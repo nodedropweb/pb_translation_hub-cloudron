@@ -1,0 +1,23 @@
+{
+  "manifestVersion": 2,
+  "id": "de.drupaltutorials.pbtranslationhub",
+  "title": "PB Translation Hub",
+  "tagline": "Translate and review Drupal module descriptions, and serve them to Project Browser and Project Store",
+  "description": "file://DESCRIPTION.md",
+  "changelog": "file://CHANGELOG.md",
+  "postInstallMessage": "file://POSTINSTALL.md",
+  "version": "0.1.0",
+  "upstreamVersion": "2026-12-06",
+  "healthCheckPath": "/api/health",
+  "httpPort": 9901,
+  "memoryLimit": 1610612736,
+  "addons": {
+    "mysql": {},
+    "localstorage": {}
+  },
+  "website": "https://pb.drupaltutorials.de",
+  "contactEmail": "CHANGE-ME@example.org",
+  "icon": "file://logo.png",
+  "tags": ["drupal", "translation", "i18n", "cms"],
+  "documentationUrl": "https://github.com/nodedropweb/pb_translation_hub-cloudron#readme"
+}

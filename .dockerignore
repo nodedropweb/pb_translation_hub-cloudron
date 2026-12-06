@@ -1,0 +1,8 @@
+hub/.git
+hub/server/node_modules
+hub/web_client/node_modules
+hub/docs
+hub/backups
+hub/flutter_client
+hub/tests
+.git
