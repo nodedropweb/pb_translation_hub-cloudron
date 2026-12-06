@@ -30,6 +30,18 @@ Then follow the post-install message: in the File Manager edit `/app/data/config
 
 Update: `git pull --recurse-submodules`, then `cloudron build` and `cloudron update`.
 
+## Install from the published image
+
+No build is needed: install the prebuilt image from ghcr.io.
+
+```bash
+cloudron install --location pb.example.org --image ghcr.io/nodedropweb/pb-translation-hub-cloudron:0.1.0
+```
+
+## Resources
+
+With the data of a large hub (about 63,000 projects, about 21,900 translations): about 125 MB memory when idle (limit 1.5 GB, plan at least 1 GB), about 1 GB database, about 860 MB of files in `/app/data`, and a 2.7 GB image. Plan about 2 GB for the data and 3 GB for the image. Moving an existing hub is described in chapter 11 of the hub documentation.
+
 ## Settings
 
 All settings live in `/app/data/config.env` (template: [`config.env.example`](config.env.example)). The secrets `JWT_SECRET` and `ENCRYPTION_KEY` are generated into `/app/data/secrets.env` on first start. Both files are part of the Cloudron backup. Keep a copy of `secrets.env` elsewhere as well: without `ENCRYPTION_KEY`, stored AI keys cannot be read after a restore on another system.
