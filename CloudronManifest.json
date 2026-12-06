@@ -20,6 +20,19 @@
   "packagerUrl": "https://www.drupal.org/u/horvan",
   "packageUrl": "https://github.com/nodedropweb/pb_translation_hub-cloudron",
   "icon": "file://logo.png",
-  "tags": ["drupal", "translation", "i18n", "cms"],
-  "documentationUrl": "https://github.com/nodedropweb/pb_translation_hub-cloudron#readme"
+  "tags": [
+    "drupal",
+    "translation",
+    "i18n",
+    "cms"
+  ],
+  "documentationUrl": "https://github.com/nodedropweb/pb_translation_hub-cloudron#readme",
+  "iconUrl": "https://raw.githubusercontent.com/nodedropweb/pb_translation_hub-cloudron/main/logo.png",
+  "minBoxVersion": "10.0.0",
+  "mediaLinks": [
+    "https://raw.githubusercontent.com/nodedropweb/pb_translation_hub/main/docs/images/en/01-module-list.png",
+    "https://raw.githubusercontent.com/nodedropweb/pb_translation_hub/main/docs/images/en/02-editor.png",
+    "https://raw.githubusercontent.com/nodedropweb/pb_translation_hub/main/docs/images/en/06-analytics.png",
+    "https://raw.githubusercontent.com/nodedropweb/pb_translation_hub/main/docs/images/en/08-store-picks.png"
+  ]
 }
