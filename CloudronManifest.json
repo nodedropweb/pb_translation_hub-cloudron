@@ -16,7 +16,9 @@
     "localstorage": {}
   },
   "website": "https://pb.drupaltutorials.de",
-  "contactEmail": "CHANGE-ME@example.org",
+  "packagerName": "horvan",
+  "packagerUrl": "https://www.drupal.org/u/horvan",
+  "packageUrl": "https://github.com/nodedropweb/pb_translation_hub-cloudron",
   "icon": "file://logo.png",
   "tags": ["drupal", "translation", "i18n", "cms"],
   "documentationUrl": "https://github.com/nodedropweb/pb_translation_hub-cloudron#readme"
