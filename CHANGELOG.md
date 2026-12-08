@@ -1,3 +1,6 @@
+[0.1.3]
+* Resource monitor: charts are no longer empty right after installation (a single measurement is shown as a dot)
+
 [0.1.2]
 * Resource monitor: memory, CPU, network and disk space over months, with CSV export and print view
 * New AI keys are checked before saving; a bulk run stops at once if the key is rejected

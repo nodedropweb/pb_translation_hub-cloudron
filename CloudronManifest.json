@@ -6,7 +6,7 @@
   "description": "file://DESCRIPTION.md",
   "changelog": "file://CHANGELOG.md",
   "postInstallMessage": "file://POSTINSTALL.md",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "upstreamVersion": "2026-12-08",
   "healthCheckPath": "/api/health",
   "httpPort": 9901,
