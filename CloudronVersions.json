@@ -44,6 +44,50 @@
             "creationDate": "Sun, 06 Dec 2026 14:39:02 GMT",
             "ts": "Sun, 06 Dec 2026 14:39:02 GMT",
             "publishState": "published"
+        },
+        "0.1.1": {
+            "manifest": {
+                "manifestVersion": 2,
+                "id": "de.drupaltutorials.pbtranslationhub",
+                "title": "PB Translation Hub",
+                "tagline": "Translate and review Drupal module descriptions, and serve them to Project Browser and Project Store",
+                "description": "The PB Translation Hub is a server that reads public information about Drupal modules from drupal.org, has the texts **translated and reviewed by people**, and adds data that drupal.org does not provide: multilingual search, use cases, ratings, trends, information on maintainers and supporters.\n\nTwo Drupal modules use it:\n\n* **PB Localizer**: an extension of Project Browser that shows translated module descriptions and categories.\n* **Project Store**: a store-style interface for finding modules.\n\n### Features\n\n* Editor with the English original beside the translation, glossary, review queue\n* AI pre-translation with each person's own key (Google Gemini or DeepL)\n* Audit of approved texts\n* Search index with synonyms, use cases, picks, maintainers, organizations, ratings\n* Public read API for the Drupal modules\n\n### Notes\n\n* After the first start, run a sync on the \"Sync\" page. A full sync is about 1,300 requests to drupal.org; please be considerate.\n* Spell checking needs a LanguageTool server (optional, see `/app/data/config.env`).\n",
+                "changelog": "* Editor for German use cases: find and mark direct address, AI suggestions, \"save and continue\"\n* Bulk rewrite of use cases without direct address, five modules in parallel\n* Profile picture from Gravatar (fetched by the server on request), profile card with larger picture and QR code\n",
+                "postInstallMessage": "The hub is installed. Two things to do:\n\n1. **Create the first administrator.** Open the File Manager of this app, edit `/app/data/config.env`, set `HUB_ADMIN_USER` and `HUB_ADMIN_PASSWORD` (at least 10 characters), and restart the app. Afterwards remove the password line.\n2. **Tell drupal.org who is asking.** In the same file set `SYNC_CONTACT` to a page or address where you can be reached. Then open the app, go to **Sync** and start a quick sync.\n\nYour secrets (`JWT_SECRET`, `ENCRYPTION_KEY`) were generated into `/app/data/secrets.env` and are part of the Cloudron backup. Keep a copy of this file elsewhere, too: without `ENCRYPTION_KEY` the stored AI keys cannot be read after a restore on another system.\n",
+                "version": "0.1.1",
+                "upstreamVersion": "2026-12-08",
+                "healthCheckPath": "/api/health",
+                "httpPort": 9901,
+                "memoryLimit": 1610612736,
+                "addons": {
+                    "mysql": {},
+                    "localstorage": {}
+                },
+                "website": "https://pb.drupaltutorials.de",
+                "packagerName": "horvan",
+                "packagerUrl": "https://www.drupal.org/u/horvan",
+                "packageUrl": "https://github.com/nodedropweb/pb_translation_hub-cloudron",
+                "icon": "file://logo.png",
+                "tags": [
+                    "drupal",
+                    "translation",
+                    "i18n",
+                    "cms"
+                ],
+                "documentationUrl": "https://github.com/nodedropweb/pb_translation_hub-cloudron#readme",
+                "iconUrl": "https://raw.githubusercontent.com/nodedropweb/pb_translation_hub-cloudron/main/logo.png",
+                "minBoxVersion": "10.0.0",
+                "mediaLinks": [
+                    "https://raw.githubusercontent.com/nodedropweb/pb_translation_hub/main/docs/images/en/01-module-list.png",
+                    "https://raw.githubusercontent.com/nodedropweb/pb_translation_hub/main/docs/images/en/02-editor.png",
+                    "https://raw.githubusercontent.com/nodedropweb/pb_translation_hub/main/docs/images/en/06-analytics.png",
+                    "https://raw.githubusercontent.com/nodedropweb/pb_translation_hub/main/docs/images/en/08-store-picks.png"
+                ],
+                "dockerImage": "ghcr.io/nodedropweb/pb-translation-hub-cloudron:0.1.1"
+            },
+            "creationDate": "Tue, 08 Dec 2026 01:00:59 GMT",
+            "ts": "Tue, 08 Dec 2026 01:00:59 GMT",
+            "publishState": "published"
         }
     }
 }
