@@ -1,3 +1,8 @@
+[0.1.2]
+* Resource monitor: memory, CPU, network and disk space over months, with CSV export and print view
+* New AI keys are checked before saving; a bulk run stops at once if the key is rejected
+* Saving a project no longer stops the drupal.org sync of maintainers and supporting organizations
+
 [0.1.1]
 * Editor for German use cases: find and mark direct address, AI suggestions, "save and continue"
 * Bulk rewrite of use cases without direct address, five modules in parallel
