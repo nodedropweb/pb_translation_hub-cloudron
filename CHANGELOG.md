@@ -1,3 +1,7 @@
+[0.2.0]
+* Data exchange between hubs: fetch modules, themes, organizations, translations, use cases and glossary from another hub (switched off until an admin enables it on the Sync page)
+* Missing data is added and newer AI texts replace older ones; what was written, changed or deleted by hand stays
+
 [0.1.3]
 * Resource monitor: charts are no longer empty right after installation (a single measurement is shown as a dot)
 
